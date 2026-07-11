@@ -22,10 +22,6 @@ Smartisan OS APP 的原汁原味移植。
 
 但是我要的是原汁原味。用的就是原版逻辑和样式，而仿制忽略某处细节的概率比移植高。
 
-甚至还有用 Webview 复刻天气的，细节差那么多。
-
-当然仿制也有极好的，例如 [`wowohut/SmartisanMusic-Revived`](https://github.com/wowohut/SmartisanMusic-Revived) ，功能完善，细节到位，甚至还能登录网易云账号，音乐这一块我更推荐你去用他的。
-
 ## 后面会移植更多 APP，甚至一步 / 大爆炸 / TNT 吗？
 
 32 位 APP 不会移植，例如输入法。
